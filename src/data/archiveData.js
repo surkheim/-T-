@@ -6,6 +6,7 @@ export const units = [
     apps: [
       { id: 'mock-assembly', title: '모의 국회 입법 시뮬레이터', description: '법안 발의부터 의결까지, 국회의 입법 과정을 체험해 보세요.', tags: ['정치와 법', '민주주의'], url: '', prompt: '학교 휴대전화 사용 기준을 법안으로 제안해 보세요. 찬반 토론을 거친 뒤 수정안과 최종 표결 결과를 기록해 보세요.' },
       { id: 'constitutional-rights', title: '생활 속 기본권 침해 판별기', description: '일상 속 사례를 살펴보고 헌법상 기본권과 그 제한 원리를 탐구해 보세요.', tags: ['정치와 법', '기본권'], url: '', prompt: '학교가 학생의 게시물을 사전 심사하는 사례에서 어떤 기본권이 관련되는지 찾아보세요. 심사의 목적과 덜 제한적인 대안을 비교해 보세요.' },
+      { id: 'election-district-master', title: '선거구 마스터 시뮬레이터', description: '같은 유권자 배치에서 선거구 경계를 바꿔 보며 획정 방식에 따라 의석수가 어떻게 달라지는지 탐구해 보세요.', tags: ['정치와 법', '선거구 획정'], url: 'https://election-district-master.vercel.app/' },
     ],
   },
   {
