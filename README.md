@@ -22,4 +22,4 @@ npm run dev
 
 ## 자료 수정
 
-`src/data/archiveData.js`의 `units`와 `schoolGroups`에서 제목, 설명, 태그, 학교명, 링크를 수정합니다. 각 항목에 고유한 `id`를 지정하고 `url`에 실제 자료 주소를 넣으면 새 창에서 열립니다. 빈 `url`은 예시 안내 페이지로 연결됩니다.
+`src/data/archiveData.js`의 `units`에서 제목, 설명, 태그, 링크를 수정합니다. 각 항목에 고유한 `id`를 지정하고 `url`에 실제 자료 주소를 넣으면 새 창에서 열립니다. 빈 `url`은 예시 안내 페이지로 연결됩니다.
